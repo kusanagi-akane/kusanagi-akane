@@ -55,6 +55,7 @@
 | **小型python多專案管理工具** | 適用於多款託管面板的python多開管理工具 | [GitHub](https://github.com/kusanagi-akane/Kusanagi-Python-Supervisor) |
 | **簡易抽獎機器人** | 輕量化、高互動性的 Discord 社群抽獎工具。 | [GitHub](https://github.com/kusanagi-akane/Giveaway) |
 | **個人網站** | 整合個人介紹、站內客服單與玩家自創圖庫的入口網站。 | [Website](https://cathome.shop/kusanagi-akane/) |
+| **Task Manager** | 從成員互動、伺服器管理到角色冒險，TaskManager 讓每個 Discord 社群找到自己的節奏。| [官網]([https://](https://taskmanager.kusana.tech/)) |
 
 ---
 
